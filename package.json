@@ -15,7 +15,7 @@
         "@semantic-release/github": "latest",
         "@semantic-release/npm": "latest",
         "husky": "^9.1.7",
-        "semantic-release": "^25.0.9",
+        "semantic-release": "^26.0.1",
         "standard-version": "^9.5.0"
     }
 }
